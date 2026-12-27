@@ -1,0 +1,16 @@
+# Built files
+target/
+*.log
+*.pdb
+
+# Secrets
+.env
+.env.*
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Data of AudioFlow: settings, sounds and recordings are personal
+/data/
+*.audioflow-profile

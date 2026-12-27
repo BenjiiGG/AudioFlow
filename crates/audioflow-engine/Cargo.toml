@@ -1,0 +1,19 @@
+[package]
+name = "audioflow-engine"
+description = "AudioFlow real-time audio engine: graph runtime, device adapters, drift compensation, supervisor."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+audioflow-i18n.workspace = true
+audioflow-dsp.workspace = true
+audioflow-routing.workspace = true
+audioflow-config.workspace = true
+rtrb = "0.4"
+thiserror = "2"
+tracing = "0.1"
+
+[lints]
+workspace = true

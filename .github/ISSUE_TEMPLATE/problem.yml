@@ -1,0 +1,48 @@
+name: Problem / Problema
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is public. **Do not attach** the log, your `config.json` or recordings: they have names of devices, applications and folders.
+        Puedes escribir en español.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be repeated?
+      placeholder: |
+        1. Open the mixer
+        2. …
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Diagnostic report
+      description: "Diagnostics → Copy report. It has no names of devices, applications, profiles or folders; read it before pasting."
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: Which version do you use?
+      options: [Installer, Portable, Built by me]
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before sending
+      options:
+        - label: I have looked at the troubleshooting guide and at the open issues.
+          required: true
+        - label: What I have written has no personal data.
+          required: true

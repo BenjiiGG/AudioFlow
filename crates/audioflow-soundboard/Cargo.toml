@@ -1,0 +1,26 @@
+[package]
+name = "audioflow-soundboard"
+description = "AudioFlow soundboard and media player: file decoding, voices, internal audio sources."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+audioflow-i18n.workspace = true
+audioflow-dsp.workspace = true
+audioflow-engine.workspace = true
+audioflow-config.workspace = true
+symphonia = { version = "0.6", features = ["all"] }
+rtrb = "0.4"
+tracing = "0.1"
+thiserror = "2"
+ureq = "3"
+
+[dev-dependencies]
+hound = "3"
+audioflow-routing.workspace = true
+audioflow-windows.workspace = true
+
+[lints]
+workspace = true
