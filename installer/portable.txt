@@ -1,0 +1,7 @@
+While this file is next to audioflow.exe, AudioFlow keeps everything (settings,
+sounds, recordings and logs) in the "data" folder beside it, and nothing in your
+Windows profile. Delete this file to use the normal folders.
+
+Mientras este archivo esté junto a audioflow.exe, AudioFlow lo guarda todo
+(ajustes, sonidos, grabaciones y registros) en la carpeta "data" que tiene al
+lado, y nada en tu perfil de Windows. Bórralo para usar las carpetas normales.

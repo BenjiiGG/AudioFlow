@@ -1,0 +1,48 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/audioflow-i18n",
+    "crates/audioflow-i18n-macros",
+    "crates/audioflow-dsp",
+    "crates/audioflow-routing",
+    "crates/audioflow-config",
+    "crates/audioflow-engine",
+    "crates/audioflow-windows",
+    "crates/audioflow-soundboard",
+    "crates/audioflow-recording",
+    "crates/audioflow-editor",
+    "crates/audioflow-ui",
+    "crates/audioflow-app",
+]
+
+[workspace.package]
+version = "0.2.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+rust-version = "1.85"
+
+[workspace.dependencies]
+audioflow-dsp = { path = "crates/audioflow-dsp" }
+audioflow-routing = { path = "crates/audioflow-routing" }
+audioflow-config = { path = "crates/audioflow-config" }
+audioflow-engine = { path = "crates/audioflow-engine" }
+audioflow-windows = { path = "crates/audioflow-windows" }
+audioflow-ui = { path = "crates/audioflow-ui" }
+audioflow-soundboard = { path = "crates/audioflow-soundboard" }
+audioflow-recording = { path = "crates/audioflow-recording" }
+audioflow-editor = { path = "crates/audioflow-editor" }
+audioflow-i18n = { path = "crates/audioflow-i18n" }
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+
+[workspace.lints.clippy]
+unwrap_used = "warn"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+debug = 1
+
+[profile.dev.package."*"]
+opt-level = 2

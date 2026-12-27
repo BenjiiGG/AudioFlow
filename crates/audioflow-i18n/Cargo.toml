@@ -1,0 +1,16 @@
+[package]
+name = "audioflow-i18n"
+description = "Language of AudioFlow's texts: Spanish in the source, others in i18n/*.json."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+audioflow-i18n-macros = { path = "../audioflow-i18n-macros" }
+
+[dev-dependencies]
+serde_json = "1"
+
+[lints]
+workspace = true

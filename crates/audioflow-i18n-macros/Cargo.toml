@@ -1,0 +1,18 @@
+[package]
+name = "audioflow-i18n-macros"
+description = "Compile-time translation of AudioFlow's texts."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[lib]
+proc-macro = true
+test = false
+doctest = false
+
+[dependencies]
+serde_json = "1"
+
+[lints]
+workspace = true

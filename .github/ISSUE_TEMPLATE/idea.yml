@@ -1,0 +1,15 @@
+name: Idea
+description: Something AudioFlow could do or do better
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you want to achieve?
+      description: The situation, rather than the button. / La situación, más que el botón.
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you do it today?
